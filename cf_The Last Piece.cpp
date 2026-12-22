@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    int a[200],i,j,k,p,l,m,n,t;
+    long long a[200],i,j,k,p,l,m,n,t;
     string s;
     cin>>t;
 
